@@ -153,8 +153,7 @@ fg.language("it")
 fe = fg.add_entry()
 
 entry_link = (
-    "https://www.aziendaspecialecarlentini.it/"
-    "wp-content/uploads/2026/05/Carlentini-min.pdf"
+    "https://www.aziendaspecialecarlentini.it/wp-content/uploads/2026/12/Carlentini-guida-raccolta-differenziata-Progitec-2026-w.pdf"
 )
 
 fe.id(entry_link)
